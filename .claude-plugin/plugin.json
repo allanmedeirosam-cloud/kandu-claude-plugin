@@ -13,5 +13,8 @@
     "tarefas",
     "gestão"
   ],
-  "repository": "https://github.com/allanmedeirosam-cloud/kandu-claude-plugin"
+  "repository": "https://github.com/allanmedeirosam-cloud/kandu-claude-plugin",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kandu.com.br/privacidade"
 }
