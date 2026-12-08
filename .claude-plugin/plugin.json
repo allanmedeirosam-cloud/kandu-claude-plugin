@@ -6,7 +6,7 @@
     "name": "Kandu",
     "url": "https://kandu.com.br"
   },
-  "homepage": "https://kandu.com.br/ajuda/integracoes/claude-e-chatgpt",
+  "homepage": "https://kandu.com.br",
   "keywords": [
     "kandu",
     "projetos",
@@ -16,5 +16,9 @@
   "repository": "https://github.com/allanmedeirosam-cloud/kandu-claude-plugin",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://kandu.com.br/privacidade"
+  "privacyPolicyUrl": "https://kandu.com.br/privacidade",
+  "displayName": "Kandu",
+  "documentationUrl": "https://kandu.com.br/ajuda/integracoes/claude-e-chatgpt",
+  "supportUrl": "https://kandu.com.br/ajuda",
+  "termsOfServiceUrl": "https://kandu.com.br/termos"
 }
