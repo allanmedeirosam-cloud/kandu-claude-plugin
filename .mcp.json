@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kandu": {
+      "type": "http",
+      "url": "https://kandu.com.br/mcp"
+    }
+  }
+}

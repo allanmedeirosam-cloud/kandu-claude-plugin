@@ -1,0 +1,17 @@
+{
+  "name": "kandu",
+  "version": "1.0.0",
+  "description": "Gerencie projetos e tarefas do Kandu por conversa: ver o que vence, criar projetos a partir de um plano, atualizar e comentar tarefas.",
+  "author": {
+    "name": "Kandu",
+    "url": "https://kandu.com.br"
+  },
+  "homepage": "https://kandu.com.br/ajuda/integracoes/claude-e-chatgpt",
+  "keywords": [
+    "kandu",
+    "projetos",
+    "tarefas",
+    "gestão"
+  ],
+  "repository": "https://github.com/allanmedeirosam-cloud/kandu-claude-plugin"
+}
